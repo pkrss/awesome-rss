@@ -1,0 +1,13 @@
+[
+  {
+    "name": "U.S. Securities and Exchange Commission",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "https://www.sec.gov/news/pressreleases.rss",
+    "homepage_url": "https://www.sec.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]

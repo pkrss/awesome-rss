@@ -1,2 +1,52 @@
 # awesome-rss
-Collect official and explicitly public RSS feeds from various regions—covering industries or organizations—while taking care to avoid issues related to trademark display, non-compete or licensing restrictions, and the risks associated with "systematic redistribution directories."
+
+An open directory of publicly available RSS and Atom feeds published by
+official government agencies, central banks, meteorological services, national
+statistical offices, financial and industry regulators, and recognized
+industry associations. The structured files in `data/` are the source of truth;
+the OPML files in `opml/` are generated from them.
+
+Only official, public institutional feeds are in scope. This project lists
+plain-text organization names, public feed and homepage URLs, and basic
+metadata. It does not host or redistribute feed articles or full-text content.
+
+## Browse the feeds
+
+- [All feeds](opml/all-feeds.opml)
+- [Central banks](opml/global-central-banks.opml)
+- [Financial institutions](opml/global-financial-institutions.opml)
+- [Meteorology](opml/global-meteorology.opml)
+- [Statistics and regulators](opml/global-statistics-and-regulators.opml)
+
+Import an OPML file into an RSS reader to subscribe to its listed feeds.
+Records with a `TODO` feed URL are research placeholders and are omitted from
+generated OPML files.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a feed. Add or update
+records in `data/*.json`, then run:
+
+```sh
+python scripts/validate_feeds.py
+python scripts/build_opml.py
+```
+
+Commit the source-data changes and generated OPML together. Pull requests run
+the same source checks and verify that generated files are up to date.
+
+## Legal and compliance
+
+The repository's metadata and directory structure are dedicated to the public
+domain under [CC0 1.0](LICENSE). This dedication applies only to the material
+in this repository; it does not apply to linked websites or feed content.
+
+No articles, full-text content, or third-party logos or trademarks are hosted
+or redistributed here—only plain-text names, public feed URLs, and basic
+metadata. All trademarks, feed contents, and copyrights remain the property of
+their respective organizations. Listing a feed does not imply endorsement or
+affiliation.
+
+To request correction or removal of a listing, open a GitHub Issue or submit a
+Pull Request identifying the affected organization and URL. We will review
+requests promptly and remove or correct a listing when appropriate.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Global Central Banks</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Bank of England" title="Bank of England" xmlUrl="https://www.bankofengland.co.uk/rss/news" htmlUrl="https://www.bankofengland.co.uk/" />
+      <outline type="rss" text="Board of Governors of the Federal Reserve System" title="Board of Governors of the Federal Reserve System" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="European Central Bank" title="European Central Bank" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/" />
+    </outline>
+  </body>
+</opml>

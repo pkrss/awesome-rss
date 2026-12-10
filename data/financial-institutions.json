@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Bank for International Settlements",
+    "region": "Global",
+    "country_code": null,
+    "category": "financial-institution",
+    "feed_url": "https://www.bis.org/doclist/all_pressrels.rss",
+    "homepage_url": "https://www.bis.org/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  },
+  {
+    "name": "International Monetary Fund",
+    "region": "Global",
+    "country_code": null,
+    "category": "financial-institution",
+    "feed_url": "https://www.imf.org/en/News/RSS",
+    "homepage_url": "https://www.imf.org/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News"
+  },
+  {
+    "name": "World Bank",
+    "region": "Global",
+    "country_code": null,
+    "category": "financial-institution",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.worldbank.org/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: add a feed only after confirming the endpoint on an official page"
+  }
+]

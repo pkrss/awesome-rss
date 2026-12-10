@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Board of Governors of the Federal Reserve System",
+    "region": "North America",
+    "country_code": "US",
+    "category": "central-bank",
+    "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "homepage_url": "https://www.federalreserve.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "All press releases"
+  },
+  {
+    "name": "European Central Bank",
+    "region": "Europe",
+    "country_code": null,
+    "category": "central-bank",
+    "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+    "homepage_url": "https://www.ecb.europa.eu/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  },
+  {
+    "name": "Bank of England",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "central-bank",
+    "feed_url": "https://www.bankofengland.co.uk/rss/news",
+    "homepage_url": "https://www.bankofengland.co.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News"
+  }
+]

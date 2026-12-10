@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Global Statistics And Regulators</title>
+  </head>
+  <body>
+    <outline text="financial-regulator" title="financial-regulator">
+      <outline type="rss" text="U.S. Securities and Exchange Commission" title="U.S. Securities and Exchange Commission" xmlUrl="https://www.sec.gov/news/pressreleases.rss" htmlUrl="https://www.sec.gov/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="rss" text="Eurostat" title="Eurostat" xmlUrl="https://ec.europa.eu/eurostat/news/rss" htmlUrl="https://ec.europa.eu/eurostat/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Eurostat",
+    "region": "Europe",
+    "country_code": null,
+    "category": "statistical-office",
+    "feed_url": "https://ec.europa.eu/eurostat/news/rss",
+    "homepage_url": "https://ec.europa.eu/eurostat/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News"
+  }
+]
