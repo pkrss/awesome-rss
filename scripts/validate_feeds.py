@@ -26,7 +26,8 @@ REQUIRED_FIELDS = {
     "notes",
 }
 TODO_PREFIX = "TODO:"
-FILENAME_RE = re.compile(r"^([A-Z]{2}|XX)-[a-z0-9-]+\.json$")
+# Lowercase ISO alpha-2 prefix, or xx for international / multi-country.
+FILENAME_RE = re.compile(r"^([a-z]{2})-[a-z0-9-]+\.json$")
 
 
 def valid_web_url(value):
@@ -42,7 +43,7 @@ def is_todo(value):
 
 
 def expected_country_code(prefix):
-    return None if prefix == "XX" else prefix
+    return None if prefix == "xx" else prefix.upper()
 
 
 def check_live_feed(url):
@@ -66,7 +67,7 @@ def validate(check_urls=False):
         match = FILENAME_RE.fullmatch(path.name)
         if not match:
             errors.append(
-                f"{path.name}: filename must be {{ISO alpha-2|XX}}-{{category}}.json"
+                f"{path.name}: filename must be {{lowercase-iso|xx}}-{{category}}.json"
             )
             continue
         file_prefix = match.group(1)

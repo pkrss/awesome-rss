@@ -1,0 +1,12 @@
+---
+description: Enforce lowercase country-code prefixes for data JSON files
+alwaysApply: true
+---
+
+# Data file naming
+
+- Put feed records only under `data/{cc}-{category}.json`.
+- `{cc}` is a lowercase ISO 3166-1 alpha-2 code (`us`, `cn`, `gb`).
+- Use `xx` for international or multi-country institutions (`country_code` null).
+- Never mix different countries in one file.
+- Record field `country_code` stays uppercase (`US`) or `null`; filename prefix stays lowercase (`us` / `xx`).

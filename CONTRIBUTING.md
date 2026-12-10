@@ -20,11 +20,14 @@ institutional RSS and Atom feeds.
 
 ## Updating the directory
 
-1. Edit the appropriate JSON file in `data/`. Filenames use a country-code
-   prefix (`US-statistics.json`, `CN-central-banks.json`). Use `XX-` for
-   international or multi-country institutions (`country_code` null). Do not
-   mix different countries in one file. Each feed record must include `name`,
-   `region`, `country_code`, `category`, `feed_url`, `homepage_url`, `format`,
+1. Edit the appropriate JSON file in `data/`. Filenames must use a lowercase
+   ISO alpha-2 country-code prefix (`us-statistics.json`,
+   `cn-central-banks.json`). Use `xx-` for international or multi-country
+   institutions (`country_code` null). Do not mix different countries in one
+   file; every record's `country_code` must match the filename prefix (`xx`
+   files use `null`). Record `country_code` values remain uppercase ISO codes
+   (or `null`). Each feed record must include `name`, `region`,
+   `country_code`, `category`, `feed_url`, `homepage_url`, `format`,
    `language`, and `notes`.
 2. Keep `feed_url` as an HTTPS URL for a feed, not a page that merely lists
    feeds. Use `rss` or `atom` for `format`.
