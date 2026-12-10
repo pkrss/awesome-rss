@@ -11,6 +11,17 @@
     "notes": "All press releases"
   },
   {
+    "name": "People's Bank of China",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "central-bank",
+    "feed_url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html",
+    "homepage_url": "https://www.pbc.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "News / communication releases"
+  },
+  {
     "name": "European Central Bank",
     "region": "Europe",
     "country_code": null,

@@ -1,5 +1,60 @@
 [
   {
+    "name": "U.S. Bureau of Labor Statistics",
+    "region": "North America",
+    "country_code": "US",
+    "category": "statistical-office",
+    "feed_url": "https://www.bls.gov/feed/bls_latest.rss",
+    "homepage_url": "https://www.bls.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Major economic indicators latest numbers"
+  },
+  {
+    "name": "U.S. Bureau of Economic Analysis",
+    "region": "North America",
+    "country_code": "US",
+    "category": "statistical-office",
+    "feed_url": "https://apps.bea.gov/rss/rss.xml",
+    "homepage_url": "https://www.bea.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News releases"
+  },
+  {
+    "name": "U.S. Census Bureau",
+    "region": "North America",
+    "country_code": "US",
+    "category": "statistical-office",
+    "feed_url": "https://www.census.gov/economic-indicators/indicator.xml",
+    "homepage_url": "https://www.census.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Economic indicators"
+  },
+  {
+    "name": "National Bureau of Statistics of China",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "statistical-office",
+    "feed_url": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
+    "homepage_url": "https://www.stats.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "Latest statistical releases"
+  },
+  {
+    "name": "National Bureau of Statistics of China",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "statistical-office",
+    "feed_url": "https://www.stats.gov.cn/sj/sjjd/rss.xml",
+    "homepage_url": "https://www.stats.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "Data interpretation"
+  },
+  {
     "name": "Eurostat",
     "region": "Europe",
     "country_code": null,

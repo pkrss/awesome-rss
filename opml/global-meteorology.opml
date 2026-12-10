@@ -3,5 +3,9 @@
   <head>
     <title>Global Meteorology</title>
   </head>
-  <body />
+  <body>
+    <outline text="meteorology" title="meteorology">
+      <outline type="atom" text="National Oceanic and Atmospheric Administration / National Weather Service" title="National Oceanic and Atmospheric Administration / National Weather Service" xmlUrl="https://api.weather.gov/alerts/active.atom" htmlUrl="https://www.weather.gov/" />
+    </outline>
+  </body>
 </opml>

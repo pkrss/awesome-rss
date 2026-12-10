@@ -8,6 +8,7 @@
       <outline type="rss" text="Bank of England" title="Bank of England" xmlUrl="https://www.bankofengland.co.uk/rss/news" htmlUrl="https://www.bankofengland.co.uk/" />
       <outline type="rss" text="Board of Governors of the Federal Reserve System" title="Board of Governors of the Federal Reserve System" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/" />
       <outline type="rss" text="European Central Bank" title="European Central Bank" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/" />
+      <outline type="rss" text="People's Bank of China" title="People's Bank of China" xmlUrl="https://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html" htmlUrl="https://www.pbc.gov.cn/" />
     </outline>
   </body>
 </opml>

@@ -9,5 +9,93 @@
     "format": "rss",
     "language": "en",
     "notes": "Press releases"
+  },
+  {
+    "name": "U.S. Securities and Exchange Commission",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "https://www.sec.gov/news/speeches-statements.rss",
+    "homepage_url": "https://www.sec.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Speeches and statements"
+  },
+  {
+    "name": "Office of the Comptroller of the Currency",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "https://www.occ.gov/rss/occ_news.xml",
+    "homepage_url": "https://www.occ.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News releases"
+  },
+  {
+    "name": "Consumer Financial Protection Bureau",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+    "homepage_url": "https://www.consumerfinance.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Newsroom"
+  },
+  {
+    "name": "Federal Deposit Insurance Corporation",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "https://public.govdelivery.com/topics/USFDIC_26/feed.rss",
+    "homepage_url": "https://www.fdic.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases via official FDIC GovDelivery topic feed"
+  },
+  {
+    "name": "Commodity Futures Trading Commission",
+    "region": "North America",
+    "country_code": "US",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.cftc.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: CFTC RSS page reports feeds temporarily disabled; re-check before adding a URL"
+  },
+  {
+    "name": "China Securities Regulatory Commission",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.csrc.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website; do not use third-party scrapers"
+  },
+  {
+    "name": "National Financial Regulatory Administration",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.nfra.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  },
+  {
+    "name": "State Administration of Foreign Exchange",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.safe.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
   }
 ]

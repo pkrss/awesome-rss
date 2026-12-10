@@ -8,16 +8,30 @@
       <outline type="rss" text="Bank of England" title="Bank of England" xmlUrl="https://www.bankofengland.co.uk/rss/news" htmlUrl="https://www.bankofengland.co.uk/" />
       <outline type="rss" text="Board of Governors of the Federal Reserve System" title="Board of Governors of the Federal Reserve System" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/" />
       <outline type="rss" text="European Central Bank" title="European Central Bank" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/" />
+      <outline type="rss" text="People's Bank of China" title="People's Bank of China" xmlUrl="https://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html" htmlUrl="https://www.pbc.gov.cn/" />
     </outline>
     <outline text="financial-institution" title="financial-institution">
       <outline type="rss" text="Bank for International Settlements" title="Bank for International Settlements" xmlUrl="https://www.bis.org/doclist/all_pressrels.rss" htmlUrl="https://www.bis.org/" />
       <outline type="rss" text="International Monetary Fund" title="International Monetary Fund" xmlUrl="https://www.imf.org/en/News/RSS" htmlUrl="https://www.imf.org/" />
+      <outline type="rss" text="U.S. Department of the Treasury / TreasuryDirect" title="U.S. Department of the Treasury / TreasuryDirect" xmlUrl="https://treasurydirect.gov/rss/mspd.xml" htmlUrl="https://treasurydirect.gov/" />
     </outline>
     <outline text="financial-regulator" title="financial-regulator">
+      <outline type="rss" text="Consumer Financial Protection Bureau" title="Consumer Financial Protection Bureau" xmlUrl="https://www.consumerfinance.gov/about-us/newsroom/feed/" htmlUrl="https://www.consumerfinance.gov/" />
+      <outline type="rss" text="Federal Deposit Insurance Corporation" title="Federal Deposit Insurance Corporation" xmlUrl="https://public.govdelivery.com/topics/USFDIC_26/feed.rss" htmlUrl="https://www.fdic.gov/" />
+      <outline type="rss" text="Office of the Comptroller of the Currency" title="Office of the Comptroller of the Currency" xmlUrl="https://www.occ.gov/rss/occ_news.xml" htmlUrl="https://www.occ.gov/" />
       <outline type="rss" text="U.S. Securities and Exchange Commission" title="U.S. Securities and Exchange Commission" xmlUrl="https://www.sec.gov/news/pressreleases.rss" htmlUrl="https://www.sec.gov/" />
+      <outline type="rss" text="U.S. Securities and Exchange Commission" title="U.S. Securities and Exchange Commission" xmlUrl="https://www.sec.gov/news/speeches-statements.rss" htmlUrl="https://www.sec.gov/" />
+    </outline>
+    <outline text="meteorology" title="meteorology">
+      <outline type="atom" text="National Oceanic and Atmospheric Administration / National Weather Service" title="National Oceanic and Atmospheric Administration / National Weather Service" xmlUrl="https://api.weather.gov/alerts/active.atom" htmlUrl="https://www.weather.gov/" />
     </outline>
     <outline text="statistical-office" title="statistical-office">
       <outline type="rss" text="Eurostat" title="Eurostat" xmlUrl="https://ec.europa.eu/eurostat/news/rss" htmlUrl="https://ec.europa.eu/eurostat/" />
+      <outline type="rss" text="National Bureau of Statistics of China" title="National Bureau of Statistics of China" xmlUrl="https://www.stats.gov.cn/sj/zxfb/rss.xml" htmlUrl="https://www.stats.gov.cn/" />
+      <outline type="rss" text="National Bureau of Statistics of China" title="National Bureau of Statistics of China" xmlUrl="https://www.stats.gov.cn/sj/sjjd/rss.xml" htmlUrl="https://www.stats.gov.cn/" />
+      <outline type="rss" text="U.S. Bureau of Economic Analysis" title="U.S. Bureau of Economic Analysis" xmlUrl="https://apps.bea.gov/rss/rss.xml" htmlUrl="https://www.bea.gov/" />
+      <outline type="rss" text="U.S. Bureau of Labor Statistics" title="U.S. Bureau of Labor Statistics" xmlUrl="https://www.bls.gov/feed/bls_latest.rss" htmlUrl="https://www.bls.gov/" />
+      <outline type="rss" text="U.S. Census Bureau" title="U.S. Census Bureau" xmlUrl="https://www.census.gov/economic-indicators/indicator.xml" htmlUrl="https://www.census.gov/" />
     </outline>
   </body>
 </opml>

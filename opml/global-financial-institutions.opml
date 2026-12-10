@@ -7,6 +7,7 @@
     <outline text="financial-institution" title="financial-institution">
       <outline type="rss" text="Bank for International Settlements" title="Bank for International Settlements" xmlUrl="https://www.bis.org/doclist/all_pressrels.rss" htmlUrl="https://www.bis.org/" />
       <outline type="rss" text="International Monetary Fund" title="International Monetary Fund" xmlUrl="https://www.imf.org/en/News/RSS" htmlUrl="https://www.imf.org/" />
+      <outline type="rss" text="U.S. Department of the Treasury / TreasuryDirect" title="U.S. Department of the Treasury / TreasuryDirect" xmlUrl="https://treasurydirect.gov/rss/mspd.xml" htmlUrl="https://treasurydirect.gov/" />
     </outline>
   </body>
 </opml>

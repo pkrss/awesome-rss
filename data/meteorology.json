@@ -4,11 +4,22 @@
     "region": "North America",
     "country_code": "US",
     "category": "meteorology",
-    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "feed_url": "https://api.weather.gov/alerts/active.atom",
     "homepage_url": "https://www.weather.gov/",
-    "format": "rss",
+    "format": "atom",
     "language": "en",
-    "notes": "TODO: confirm a direct public feed URL; do not use the feed directory page"
+    "notes": "Active weather alerts Atom index (CAP)"
+  },
+  {
+    "name": "China Meteorological Administration",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "meteorology",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.cma.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: subscription page exists but no verified current direct feed URL; do not use third-party scrapers"
   },
   {
     "name": "World Meteorological Organization",
