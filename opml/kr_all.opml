@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>KR All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Bank of Korea" title="Bank of Korea" xmlUrl="https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069" htmlUrl="https://www.bok.or.kr/eng/" />
+    </outline>
+  </body>
+</opml>

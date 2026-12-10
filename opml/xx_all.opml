@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>XX All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="European Central Bank" title="European Central Bank" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/" />
+    </outline>
+    <outline text="financial-institution" title="financial-institution">
+      <outline type="rss" text="Bank for International Settlements" title="Bank for International Settlements" xmlUrl="https://www.bis.org/doclist/all_pressrels.rss" htmlUrl="https://www.bis.org/" />
+      <outline type="rss" text="International Monetary Fund" title="International Monetary Fund" xmlUrl="https://www.imf.org/en/News/RSS" htmlUrl="https://www.imf.org/" />
+    </outline>
+    <outline text="financial-regulator" title="financial-regulator">
+      <outline type="rss" text="European Banking Authority" title="European Banking Authority" xmlUrl="https://www.eba.europa.eu/rss.xml" htmlUrl="https://www.eba.europa.eu/" />
+      <outline type="rss" text="European Securities and Markets Authority" title="European Securities and Markets Authority" xmlUrl="https://www.esma.europa.eu/rss.xml" htmlUrl="https://www.esma.europa.eu/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="rss" text="Eurostat" title="Eurostat" xmlUrl="https://ec.europa.eu/eurostat/cache/RSS/rss_estat_news.xml" htmlUrl="https://ec.europa.eu/eurostat/" />
+    </outline>
+  </body>
+</opml>

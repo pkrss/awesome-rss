@@ -10,3 +10,8 @@ alwaysApply: true
 - Use `xx` for international or multi-country institutions (`country_code` null).
 - Never mix different countries in one file.
 - Record field `country_code` stays uppercase (`US`) or `null`; filename prefix stays lowercase (`us` / `xx`).
+
+# OPML country aggregates
+
+- `scripts/build_opml.py` must emit `opml/{cc}_all.opml` for each country with live feeds.
+- Each `{cc}_all.opml` aggregates every category for that country (`xx_all.opml` for international).

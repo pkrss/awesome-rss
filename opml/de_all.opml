@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>DE All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Deutsche Bundesbank" title="Deutsche Bundesbank" xmlUrl="https://www.bundesbank.de/service/rss/en/633306/feed.rss" htmlUrl="https://www.bundesbank.de/" />
+    </outline>
+    <outline text="financial-regulator" title="financial-regulator">
+      <outline type="rss" text="Federal Financial Supervisory Authority (BaFin)" title="Federal Financial Supervisory Authority (BaFin)" xmlUrl="https://www.bafin.de/EN/service/rss/_function/rssnewsfeed.xml?nn=161510" htmlUrl="https://www.bafin.de/" />
+    </outline>
+    <outline text="meteorology" title="meteorology">
+      <outline type="rss" text="Deutscher Wetterdienst" title="Deutscher Wetterdienst" xmlUrl="https://www.dwd.de/DWD/warnungen/cap-feed/en/rss.xml" htmlUrl="https://www.dwd.de/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="rss" text="Federal Statistical Office (Destatis)" title="Federal Statistical Office (Destatis)" xmlUrl="https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml?nn=241288" htmlUrl="https://www.destatis.de/" />
+    </outline>
+  </body>
+</opml>

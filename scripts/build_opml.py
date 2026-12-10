@@ -23,6 +23,10 @@ OUTPUT_GROUPS = {
 }
 
 
+def country_prefix(country_code):
+    return "xx" if country_code is None else str(country_code).lower()
+
+
 def load_feeds():
     feeds = []
     for path in sorted(DATA_DIR.glob("*.json")):
@@ -75,6 +79,14 @@ def generated_files():
         ]
         title = filename.removesuffix(".opml").replace("-", " ").title()
         files[filename] = make_opml(title, selected)
+
+    by_country = {}
+    for feed in feeds:
+        prefix = country_prefix(feed.get("country_code"))
+        by_country.setdefault(prefix, []).append(feed)
+    for prefix in sorted(by_country):
+        filename = f"{prefix}_all.opml"
+        files[filename] = make_opml(f"{prefix.upper()} All Feeds", by_country[prefix])
     return files
 
 

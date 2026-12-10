@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>CH All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Swiss National Bank" title="Swiss National Bank" xmlUrl="https://www.snb.ch/public/rss/en/pressrel" htmlUrl="https://www.snb.ch/" />
+    </outline>
+  </body>
+</opml>

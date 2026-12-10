@@ -31,7 +31,9 @@ institutional RSS and Atom feeds.
    `language`, and `notes`.
 2. Keep `feed_url` as an HTTPS URL for a feed, not a page that merely lists
    feeds. Use `rss` or `atom` for `format`.
-3. Generate and validate the OPML files:
+3. Generate and validate the OPML files. The builder also writes per-country
+   aggregates as `opml/{cc}_all.opml` (lowercase country code; `xx_all.opml`
+   for international):
 
    ```sh
    python scripts/validate_feeds.py

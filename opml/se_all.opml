@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>SE All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Sveriges Riksbank" title="Sveriges Riksbank" xmlUrl="https://www.riksbank.se/en-gb/rss/press-releases/" htmlUrl="https://www.riksbank.se/" />
+    </outline>
+  </body>
+</opml>

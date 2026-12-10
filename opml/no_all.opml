@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>NO All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Norges Bank" title="Norges Bank" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/" htmlUrl="https://www.norges-bank.no/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="rss" text="Statistics Norway" title="Statistics Norway" xmlUrl="https://www.ssb.no/en/rss" htmlUrl="https://www.ssb.no/" />
+    </outline>
+  </body>
+</opml>

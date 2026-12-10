@@ -18,6 +18,10 @@ metadata. It does not host or redistribute feed articles or full-text content.
 - [Meteorology](opml/global-meteorology.opml)
 - [Statistics and regulators](opml/global-statistics-and-regulators.opml)
 
+Country aggregates (all categories for one country) are generated as
+`opml/{cc}_all.opml`, for example [US](opml/us_all.opml), [CN](opml/cn_all.opml),
+and [international / `xx`](opml/xx_all.opml).
+
 Import an OPML file into an RSS reader to subscribe to its listed feeds.
 Records with a `TODO` feed URL are research placeholders and are omitted from
 generated OPML files.

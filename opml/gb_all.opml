@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>GB All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Bank of England" title="Bank of England" xmlUrl="https://www.bankofengland.co.uk/rss/news" htmlUrl="https://www.bankofengland.co.uk/" />
+    </outline>
+    <outline text="financial-regulator" title="financial-regulator">
+      <outline type="rss" text="Financial Conduct Authority" title="Financial Conduct Authority" xmlUrl="https://www.fca.org.uk/news/rss.xml" htmlUrl="https://www.fca.org.uk/" />
+    </outline>
+    <outline text="meteorology" title="meteorology">
+      <outline type="rss" text="Met Office" title="Met Office" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK" htmlUrl="https://www.metoffice.gov.uk/" />
+      <outline type="rss" text="Met Office" title="Met Office" xmlUrl="https://www.metoffice.gov.uk/feed/syndication/news-rss.xml" htmlUrl="https://www.metoffice.gov.uk/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="rss" text="Office for National Statistics" title="Office for National Statistics" xmlUrl="https://www.ons.gov.uk/releasecalendar?rss&amp;highlight=true&amp;limit=10&amp;page=1&amp;release-type=type-published&amp;sort=date-newest" htmlUrl="https://www.ons.gov.uk/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AU All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Reserve Bank of Australia" title="Reserve Bank of Australia" xmlUrl="https://www.rba.gov.au/rss/rss-cb-media-releases.xml" htmlUrl="https://www.rba.gov.au/" />
+    </outline>
+  </body>
+</opml>

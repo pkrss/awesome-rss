@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>CA All Feeds</title>
+  </head>
+  <body>
+    <outline text="central-bank" title="central-bank">
+      <outline type="rss" text="Bank of Canada" title="Bank of Canada" xmlUrl="https://www.bankofcanada.ca/content_type/press-releases/feed/" htmlUrl="https://www.bankofcanada.ca/" />
+    </outline>
+    <outline text="statistical-office" title="statistical-office">
+      <outline type="atom" text="Statistics Canada" title="Statistics Canada" xmlUrl="https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom" htmlUrl="https://www.statcan.gc.ca/" />
+    </outline>
+  </body>
+</opml>
