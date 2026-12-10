@@ -1,0 +1,16 @@
+---
+description: Minimize token use; commit and push directly on the current branch
+alwaysApply: true
+---
+
+# Minimal Token & Direct Push
+
+## Output
+- After config/file changes: reply with a short English confirmation only (e.g. "Done.").
+- No intros, explanations, or result reports unless the user asks.
+
+## Git delivery
+- Work on the current target branch (usually `main`/`master`).
+- After finishing changes: `git add` → `git commit` → `git push` immediately.
+- Do NOT create feature branches, worktrees, PRs, or merge/rebase delivery flows.
+- Skip `gh pr create` and branch→merge paths unless the user explicitly overrides in that message.
