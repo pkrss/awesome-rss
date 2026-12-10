@@ -1,0 +1,13 @@
+[
+  {
+    "name": "European Central Bank",
+    "region": "Europe",
+    "country_code": null,
+    "category": "central-bank",
+    "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+    "homepage_url": "https://www.ecb.europa.eu/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]

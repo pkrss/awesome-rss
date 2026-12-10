@@ -25,7 +25,8 @@ generated OPML files.
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a feed. Add or update
-records in `data/*.json`, then run:
+records in country-prefixed `data/{CC}-*.json` files (`XX-` for international),
+then run:
 
 ```sh
 python scripts/validate_feeds.py

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Bank of England",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "central-bank",
+    "feed_url": "https://www.bankofengland.co.uk/rss/news",
+    "homepage_url": "https://www.bankofengland.co.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News"
+  }
+]

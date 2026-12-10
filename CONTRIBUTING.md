@@ -20,9 +20,12 @@ institutional RSS and Atom feeds.
 
 ## Updating the directory
 
-1. Edit the appropriate JSON file in `data/`. Each feed record must include
-   `name`, `region`, `country_code`, `category`, `feed_url`, `homepage_url`,
-   `format`, `language`, and `notes`.
+1. Edit the appropriate JSON file in `data/`. Filenames use a country-code
+   prefix (`US-statistics.json`, `CN-central-banks.json`). Use `XX-` for
+   international or multi-country institutions (`country_code` null). Do not
+   mix different countries in one file. Each feed record must include `name`,
+   `region`, `country_code`, `category`, `feed_url`, `homepage_url`, `format`,
+   `language`, and `notes`.
 2. Keep `feed_url` as an HTTPS URL for a feed, not a page that merely lists
    feeds. Use `rss` or `atom` for `format`.
 3. Generate and validate the OPML files:

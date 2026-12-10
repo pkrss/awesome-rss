@@ -26,6 +26,7 @@ REQUIRED_FIELDS = {
     "notes",
 }
 TODO_PREFIX = "TODO:"
+FILENAME_RE = re.compile(r"^([A-Z]{2}|XX)-[a-z0-9-]+\.json$")
 
 
 def valid_web_url(value):
@@ -38,6 +39,10 @@ def valid_web_url(value):
 
 def is_todo(value):
     return isinstance(value, str) and value.startswith(TODO_PREFIX)
+
+
+def expected_country_code(prefix):
+    return None if prefix == "XX" else prefix
 
 
 def check_live_feed(url):
@@ -58,6 +63,15 @@ def validate(check_urls=False):
     records_count = 0
 
     for path in sorted(DATA_DIR.glob("*.json")):
+        match = FILENAME_RE.fullmatch(path.name)
+        if not match:
+            errors.append(
+                f"{path.name}: filename must be {{ISO alpha-2|XX}}-{{category}}.json"
+            )
+            continue
+        file_prefix = match.group(1)
+        file_country = expected_country_code(file_prefix)
+
         try:
             records = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as error:
@@ -89,6 +103,11 @@ def validate(check_urls=False):
                 r"[A-Z]{2}", str(record["country_code"])
             ):
                 errors.append(f"{location}: country_code must be an ISO alpha-2 code or null")
+            elif record["country_code"] != file_country:
+                errors.append(
+                    f"{location}: country_code must match filename prefix "
+                    f"{file_prefix} (expected {file_country!r})"
+                )
             if not isinstance(record["format"], str) or record["format"] not in {
                 "rss",
                 "atom",

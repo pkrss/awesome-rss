@@ -1,0 +1,13 @@
+[
+  {
+    "name": "World Meteorological Organization",
+    "region": "Global",
+    "country_code": null,
+    "category": "meteorology",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://wmo.int/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  }
+]

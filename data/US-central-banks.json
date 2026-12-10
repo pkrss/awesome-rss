@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Board of Governors of the Federal Reserve System",
+    "region": "North America",
+    "country_code": "US",
+    "category": "central-bank",
+    "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "homepage_url": "https://www.federalreserve.gov/",
+    "format": "rss",
+    "language": "en",
+    "notes": "All press releases"
+  }
+]

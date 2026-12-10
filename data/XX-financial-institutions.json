@@ -22,17 +22,6 @@
     "notes": "News"
   },
   {
-    "name": "U.S. Department of the Treasury / TreasuryDirect",
-    "region": "North America",
-    "country_code": "US",
-    "category": "financial-institution",
-    "feed_url": "https://treasurydirect.gov/rss/mspd.xml",
-    "homepage_url": "https://treasurydirect.gov/",
-    "format": "rss",
-    "language": "en",
-    "notes": "Monthly Statement of the Public Debt"
-  },
-  {
     "name": "World Bank",
     "region": "Global",
     "country_code": null,

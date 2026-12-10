@@ -1,0 +1,24 @@
+[
+  {
+    "name": "National Bureau of Statistics of China",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "statistical-office",
+    "feed_url": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
+    "homepage_url": "https://www.stats.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "Latest statistical releases"
+  },
+  {
+    "name": "National Bureau of Statistics of China",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "statistical-office",
+    "feed_url": "https://www.stats.gov.cn/sj/sjjd/rss.xml",
+    "homepage_url": "https://www.stats.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "Data interpretation"
+  }
+]

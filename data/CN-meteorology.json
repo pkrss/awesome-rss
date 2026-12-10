@@ -1,0 +1,13 @@
+[
+  {
+    "name": "China Meteorological Administration",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "meteorology",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.cma.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: subscription page exists but no verified current direct feed URL; do not use third-party scrapers"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "China Securities Regulatory Commission",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.csrc.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website; do not use third-party scrapers"
+  },
+  {
+    "name": "National Financial Regulatory Administration",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.nfra.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  },
+  {
+    "name": "State Administration of Foreign Exchange",
+    "region": "Asia",
+    "country_code": "CN",
+    "category": "financial-regulator",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.safe.gov.cn/",
+    "format": "rss",
+    "language": "zh",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  }
+]

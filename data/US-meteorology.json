@@ -1,0 +1,13 @@
+[
+  {
+    "name": "National Oceanic and Atmospheric Administration / National Weather Service",
+    "region": "North America",
+    "country_code": "US",
+    "category": "meteorology",
+    "feed_url": "https://api.weather.gov/alerts/active.atom",
+    "homepage_url": "https://www.weather.gov/",
+    "format": "atom",
+    "language": "en",
+    "notes": "Active weather alerts Atom index (CAP)"
+  }
+]

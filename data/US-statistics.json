@@ -31,38 +31,5 @@
     "format": "rss",
     "language": "en",
     "notes": "Economic indicators"
-  },
-  {
-    "name": "National Bureau of Statistics of China",
-    "region": "Asia",
-    "country_code": "CN",
-    "category": "statistical-office",
-    "feed_url": "https://www.stats.gov.cn/sj/zxfb/rss.xml",
-    "homepage_url": "https://www.stats.gov.cn/",
-    "format": "rss",
-    "language": "zh",
-    "notes": "Latest statistical releases"
-  },
-  {
-    "name": "National Bureau of Statistics of China",
-    "region": "Asia",
-    "country_code": "CN",
-    "category": "statistical-office",
-    "feed_url": "https://www.stats.gov.cn/sj/sjjd/rss.xml",
-    "homepage_url": "https://www.stats.gov.cn/",
-    "format": "rss",
-    "language": "zh",
-    "notes": "Data interpretation"
-  },
-  {
-    "name": "Eurostat",
-    "region": "Europe",
-    "country_code": null,
-    "category": "statistical-office",
-    "feed_url": "https://ec.europa.eu/eurostat/news/rss",
-    "homepage_url": "https://ec.europa.eu/eurostat/",
-    "format": "rss",
-    "language": "en",
-    "notes": "News"
   }
 ]
