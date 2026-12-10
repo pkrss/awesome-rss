@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Bank of Korea",
+    "region": "Asia",
+    "country_code": "KR",
+    "category": "central-bank",
+    "feed_url": "https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069",
+    "homepage_url": "https://www.bok.or.kr/eng/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]

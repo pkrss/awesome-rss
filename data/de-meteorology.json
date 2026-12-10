@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Deutscher Wetterdienst",
+    "region": "Europe",
+    "country_code": "DE",
+    "category": "meteorology",
+    "feed_url": "https://www.dwd.de/DWD/warnungen/cap-feed/en/rss.xml",
+    "homepage_url": "https://www.dwd.de/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Official weather warnings"
+  }
+]

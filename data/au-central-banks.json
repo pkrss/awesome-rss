@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Reserve Bank of Australia",
+    "region": "Oceania",
+    "country_code": "AU",
+    "category": "central-bank",
+    "feed_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+    "homepage_url": "https://www.rba.gov.au/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Media releases"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Statistics Canada",
+    "region": "North America",
+    "country_code": "CA",
+    "category": "statistical-office",
+    "feed_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+    "homepage_url": "https://www.statcan.gc.ca/",
+    "format": "atom",
+    "language": "en",
+    "notes": "The Daily — all subjects"
+  }
+]

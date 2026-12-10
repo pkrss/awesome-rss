@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Statistics Norway",
+    "region": "Europe",
+    "country_code": "NO",
+    "category": "statistical-office",
+    "feed_url": "https://www.ssb.no/en/rss",
+    "homepage_url": "https://www.ssb.no/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Latest releases"
+  }
+]

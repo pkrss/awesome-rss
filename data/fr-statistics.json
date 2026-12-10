@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Institut national de la statistique et des études économiques",
+    "region": "Europe",
+    "country_code": "FR",
+    "category": "statistical-office",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.insee.fr/",
+    "format": "rss",
+    "language": "fr",
+    "notes": "TODO: confirm a current direct public feed URL from the official website"
+  }
+]

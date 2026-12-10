@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Stats NZ",
+    "region": "Oceania",
+    "country_code": "NZ",
+    "category": "statistical-office",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.stats.govt.nz/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: confirm a current direct public feed URL from the official website"
+  }
+]

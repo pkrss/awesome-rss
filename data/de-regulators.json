@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Federal Financial Supervisory Authority (BaFin)",
+    "region": "Europe",
+    "country_code": "DE",
+    "category": "financial-regulator",
+    "feed_url": "https://www.bafin.de/EN/service/rss/_function/rssnewsfeed.xml?nn=161510",
+    "homepage_url": "https://www.bafin.de/",
+    "format": "rss",
+    "language": "en",
+    "notes": "All news"
+  }
+]

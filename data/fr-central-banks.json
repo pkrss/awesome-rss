@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Banque de France",
+    "region": "Europe",
+    "country_code": "FR",
+    "category": "central-bank",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.banque-france.fr/",
+    "format": "rss",
+    "language": "fr",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  }
+]

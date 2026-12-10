@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Federal Statistical Office (Destatis)",
+    "region": "Europe",
+    "country_code": "DE",
+    "category": "statistical-office",
+    "feed_url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml?nn=241288",
+    "homepage_url": "https://www.destatis.de/",
+    "format": "rss",
+    "language": "de",
+    "notes": "Press releases"
+  }
+]

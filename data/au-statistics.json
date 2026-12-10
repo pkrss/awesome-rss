@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Australian Bureau of Statistics",
+    "region": "Oceania",
+    "country_code": "AU",
+    "category": "statistical-office",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.abs.gov.au/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: confirm a current direct public feed URL from the official website"
+  }
+]

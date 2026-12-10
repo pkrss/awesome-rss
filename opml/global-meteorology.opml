@@ -5,6 +5,9 @@
   </head>
   <body>
     <outline text="meteorology" title="meteorology">
+      <outline type="rss" text="Deutscher Wetterdienst" title="Deutscher Wetterdienst" xmlUrl="https://www.dwd.de/DWD/warnungen/cap-feed/en/rss.xml" htmlUrl="https://www.dwd.de/" />
+      <outline type="rss" text="Met Office" title="Met Office" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK" htmlUrl="https://www.metoffice.gov.uk/" />
+      <outline type="rss" text="Met Office" title="Met Office" xmlUrl="https://www.metoffice.gov.uk/feed/syndication/news-rss.xml" htmlUrl="https://www.metoffice.gov.uk/" />
       <outline type="atom" text="National Oceanic and Atmospheric Administration / National Weather Service" title="National Oceanic and Atmospheric Administration / National Weather Service" xmlUrl="https://api.weather.gov/alerts/active.atom" htmlUrl="https://www.weather.gov/" />
     </outline>
   </body>

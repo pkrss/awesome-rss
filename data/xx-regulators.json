@@ -1,0 +1,24 @@
+[
+  {
+    "name": "European Securities and Markets Authority",
+    "region": "Europe",
+    "country_code": null,
+    "category": "financial-regulator",
+    "feed_url": "https://www.esma.europa.eu/rss.xml",
+    "homepage_url": "https://www.esma.europa.eu/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News and publications"
+  },
+  {
+    "name": "European Banking Authority",
+    "region": "Europe",
+    "country_code": null,
+    "category": "financial-regulator",
+    "feed_url": "https://www.eba.europa.eu/rss.xml",
+    "homepage_url": "https://www.eba.europa.eu/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News and publications"
+  }
+]

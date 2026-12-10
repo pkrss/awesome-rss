@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Financial Conduct Authority",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "financial-regulator",
+    "feed_url": "https://www.fca.org.uk/news/rss.xml",
+    "homepage_url": "https://www.fca.org.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News"
+  }
+]

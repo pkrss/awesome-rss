@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Met Office",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "meteorology",
+    "feed_url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK",
+    "homepage_url": "https://www.metoffice.gov.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "UK severe weather warnings"
+  },
+  {
+    "name": "Met Office",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "meteorology",
+    "feed_url": "https://www.metoffice.gov.uk/feed/syndication/news-rss.xml",
+    "homepage_url": "https://www.metoffice.gov.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "News releases"
+  }
+]

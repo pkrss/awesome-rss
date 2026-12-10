@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Office for National Statistics",
+    "region": "Europe",
+    "country_code": "GB",
+    "category": "statistical-office",
+    "feed_url": "https://www.ons.gov.uk/releasecalendar?rss&highlight=true&limit=10&page=1&release-type=type-published&sort=date-newest",
+    "homepage_url": "https://www.ons.gov.uk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Release calendar — published releases"
+  }
+]

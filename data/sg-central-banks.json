@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Monetary Authority of Singapore",
+    "region": "Asia",
+    "country_code": "SG",
+    "category": "central-bank",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.mas.gov.sg/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: MAS advertises email alerts; confirm any official public feed before adding"
+  }
+]

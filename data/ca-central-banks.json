@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Bank of Canada",
+    "region": "North America",
+    "country_code": "CA",
+    "category": "central-bank",
+    "feed_url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+    "homepage_url": "https://www.bankofcanada.ca/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Norges Bank",
+    "region": "Europe",
+    "country_code": "NO",
+    "category": "central-bank",
+    "feed_url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
+    "homepage_url": "https://www.norges-bank.no/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]

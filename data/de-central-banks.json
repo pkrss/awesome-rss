@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Deutsche Bundesbank",
+    "region": "Europe",
+    "country_code": "DE",
+    "category": "central-bank",
+    "feed_url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+    "homepage_url": "https://www.bundesbank.de/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Latest updates"
+  }
+]

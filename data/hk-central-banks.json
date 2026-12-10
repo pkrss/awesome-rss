@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Hong Kong Monetary Authority",
+    "region": "Asia",
+    "country_code": "HK",
+    "category": "central-bank",
+    "feed_url": "TODO: verify an official public RSS or Atom endpoint",
+    "homepage_url": "https://www.hkma.gov.hk/",
+    "format": "rss",
+    "language": "en",
+    "notes": "TODO: confirm a direct public feed URL from the official website"
+  }
+]

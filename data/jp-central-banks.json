@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Bank of Japan",
+    "region": "Asia",
+    "country_code": "JP",
+    "category": "central-bank",
+    "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+    "homepage_url": "https://www.boj.or.jp/en/",
+    "format": "rss",
+    "language": "en",
+    "notes": "What's New"
+  }
+]

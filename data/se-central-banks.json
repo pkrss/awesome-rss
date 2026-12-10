@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Sveriges Riksbank",
+    "region": "Europe",
+    "country_code": "SE",
+    "category": "central-bank",
+    "feed_url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+    "homepage_url": "https://www.riksbank.se/",
+    "format": "rss",
+    "language": "en",
+    "notes": "Press releases"
+  }
+]
