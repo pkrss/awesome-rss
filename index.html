@@ -106,6 +106,45 @@
       animation: rise 0.8s 0.2s ease both;
     }
 
+    .repo-links {
+      list-style: none;
+      padding: 0;
+      margin: 1.75rem 0 0;
+      display: grid;
+      gap: 0.55rem 1.5rem;
+      animation: rise 0.8s 0.24s ease both;
+    }
+
+    @media (min-width: 640px) {
+      .repo-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .repo-links li {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      min-width: 0;
+    }
+
+    .repo-links a {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent-soft);
+      width: fit-content;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .repo-links a:hover { color: var(--accent); }
+
+    .repo-links span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -296,8 +335,13 @@
       </p>
       <div class="cta">
         <a class="btn btn-primary" href="opml/all-feeds.opml">Download all feeds (OPML)</a>
-        <a class="btn btn-ghost" href="https://github.com/pkrss/awesome-rss">View on GitHub</a>
+        <a class="btn btn-ghost" href="https://github.com/pkrss/awesome-rss/">View on GitHub</a>
       </div>
+      <ul class="repo-links" aria-label="Repository links">
+        <li><a href="https://github.com/pkrss/awesome-rss/">github.com/pkrss/awesome-rss</a><span>repository</span></li>
+        <li><a href="https://github.com/pkrss/awesome-rss/tree/main/data/">data/</a><span>source JSON records</span></li>
+        <li><a href="https://github.com/pkrss/awesome-rss/tree/main/opml/">opml/</a><span>generated subscription files</span></li>
+      </ul>
       <div class="stats" aria-label="Directory snapshot">
         <div class="stat"><strong>51</strong><span>listed records</span></div>
         <div class="stat"><strong>38</strong><span>live feed URLs</span></div>
@@ -308,6 +352,36 @@
   </header>
 
   <main>
+    <section id="concepts" aria-labelledby="concepts-heading">
+      <div class="wrap">
+        <h2 id="concepts-heading">RSS and OPML</h2>
+        <p class="section-lead">
+          This directory lists feed URLs and packages them as OPML so you can subscribe in bulk.
+        </p>
+        <div class="explain">
+          <div>
+            <h3>RSS / Atom</h3>
+            <p>
+              RSS and Atom are XML formats publishers use to announce updates.
+              An RSS reader polls a feed URL and shows new items (press releases,
+              data releases, advisories) without visiting each site by hand.
+              This project records public feed URLs from official institutions—not article text.
+            </p>
+          </div>
+          <div>
+            <h3>OPML</h3>
+            <p>
+              OPML is a simple XML outline format that RSS readers use to import
+              and export subscription lists. Download an <code>.opml</code> file from
+              this site (or from
+              <a href="https://github.com/pkrss/awesome-rss/tree/main/opml/">opml/</a>
+              on GitHub), import it once, and your reader subscribes to every listed feed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="browse" aria-labelledby="browse-heading">
       <div class="wrap">
         <h2 id="browse-heading">Browse OPML</h2>
@@ -343,7 +417,12 @@
       <div class="wrap">
         <h2 id="structure-heading">File structure</h2>
         <p class="section-lead">
-          <code>data/</code> is the source of truth. OPML under <code>opml/</code> is generated and should stay in sync.
+          <a href="https://github.com/pkrss/awesome-rss/tree/main/data/"><code>data/</code></a>
+          is the source of truth.
+          OPML under
+          <a href="https://github.com/pkrss/awesome-rss/tree/main/opml/"><code>opml/</code></a>
+          is generated and should stay in sync. Full tree:
+          <a href="https://github.com/pkrss/awesome-rss/">github.com/pkrss/awesome-rss</a>.
         </p>
         <pre class="tree" aria-label="Repository layout"><span class="dir">awesome-rss/</span>
 ├── <span class="file">index.html</span>                 <span class="note"># this GitHub Pages site</span>
