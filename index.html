@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>awesome-rss — Official institutional RSS &amp; Atom feeds</title>
+  <meta name="description" content="Open directory of public RSS and Atom feeds from governments, central banks, meteorological services, statistical offices, and regulators." />
+  <link rel="canonical" href="https://pkrss.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0c1f2e;
+      --ink-soft: #1a3348;
+      --paper: #e8eef2;
+      --muted: #5a7388;
+      --line: rgba(12, 31, 46, 0.12);
+      --accent: #c45c26;
+      --accent-soft: #f3d9c8;
+      --sea: #2a6f7c;
+      --glow: rgba(42, 111, 124, 0.18);
+      --max: 68rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, var(--glow), transparent 55%),
+        radial-gradient(900px 500px at 95% 5%, rgba(196, 92, 38, 0.12), transparent 50%),
+        linear-gradient(180deg, #f4f7f9 0%, var(--paper) 40%, #dfe8ee 100%);
+      min-height: 100vh;
+    }
+
+    a { color: var(--sea); text-underline-offset: 0.18em; }
+    a:hover { color: var(--accent); }
+
+    .wrap {
+      width: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* —— Hero —— */
+    .hero {
+      padding: clamp(3.5rem, 10vw, 7rem) 0 clamp(2.5rem, 6vw, 4rem);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(
+          -12deg,
+          transparent,
+          transparent 11px,
+          rgba(12, 31, 46, 0.035) 11px,
+          rgba(12, 31, 46, 0.035) 12px
+        );
+      pointer-events: none;
+      mask-image: linear-gradient(180deg, #000 40%, transparent 95%);
+    }
+
+    .brand {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(2.75rem, 8vw, 4.75rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+      animation: rise 0.8s ease both;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .lede {
+      max-width: 36rem;
+      font-size: clamp(1.1rem, 2.4vw, 1.3rem);
+      color: var(--ink-soft);
+      margin: 0 0 0.75rem;
+      animation: rise 0.8s 0.08s ease both;
+    }
+
+    .sub {
+      max-width: 34rem;
+      color: var(--muted);
+      margin: 0 0 2rem;
+      animation: rise 0.8s 0.14s ease both;
+    }
+
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      animation: rise 0.8s 0.2s ease both;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 0.35rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #f5f8fa;
+    }
+    .btn-primary:hover { background: var(--sea); color: #fff; }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost:hover { border-color: var(--sea); color: var(--sea); }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem 2.5rem;
+      margin-top: 2.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+      animation: rise 0.8s 0.28s ease both;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .stat span {
+      font-size: 0.85rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* —— Sections —— */
+    section {
+      padding: clamp(2.5rem, 5vw, 4rem) 0;
+    }
+
+    section + section {
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(1.65rem, 3.5vw, 2.15rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.5rem;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      max-width: 38rem;
+      margin: 0 0 1.75rem;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+      gap: 0.65rem 1.25rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .link-grid a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      padding-bottom: 0.1rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .link-grid a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent-soft);
+    }
+
+    .link-grid .tag {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    /* —— Structure —— */
+    .tree {
+      font-family: ui-monospace, "IBM Plex Mono", Menlo, monospace;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      background: var(--ink);
+      color: #c5d4df;
+      padding: 1.35rem 1.5rem;
+      border-radius: 0.4rem;
+      overflow-x: auto;
+      margin: 0 0 1.75rem;
+      box-shadow: 0 18px 40px rgba(12, 31, 46, 0.18);
+    }
+
+    .tree .dir { color: #7ec8d4; }
+    .tree .note { color: #8a9bab; }
+    .tree .file { color: #e8eef2; }
+
+    .explain {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 720px) {
+      .explain {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem 2rem;
+      }
+    }
+
+    .explain h3 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.15rem;
+      margin: 0 0 0.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .explain p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .explain code {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 0.88em;
+      background: rgba(12, 31, 46, 0.06);
+      padding: 0.1em 0.35em;
+      border-radius: 0.2em;
+      color: var(--ink);
+    }
+
+    /* —— Footer —— */
+    footer {
+      padding: 2rem 0 3rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer p { margin: 0 0 0.5rem; max-width: 40rem; }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="brand">awesome<span>-rss</span></h1>
+      <p class="lede">
+        An open directory of public RSS and Atom feeds from official institutions.
+      </p>
+      <p class="sub">
+        Governments, central banks, meteorological services, statistical offices,
+        regulators, and industry associations — metadata and feed URLs only, no article content.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="opml/all-feeds.opml">Download all feeds (OPML)</a>
+        <a class="btn btn-ghost" href="https://github.com/pkrss/awesome-rss">View on GitHub</a>
+      </div>
+      <div class="stats" aria-label="Directory snapshot">
+        <div class="stat"><strong>51</strong><span>listed records</span></div>
+        <div class="stat"><strong>38</strong><span>live feed URLs</span></div>
+        <div class="stat"><strong>16</strong><span>countries / regions</span></div>
+        <div class="stat"><strong>5</strong><span>categories</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="browse" aria-labelledby="browse-heading">
+      <div class="wrap">
+        <h2 id="browse-heading">Browse OPML</h2>
+        <p class="section-lead">
+          Import any file into an RSS reader. Records with a <code>TODO</code> feed URL are research placeholders and are omitted from generated OPML.
+        </p>
+        <ul class="link-grid">
+          <li><a href="opml/all-feeds.opml">All feeds<span class="tag">opml/all-feeds.opml</span></a></li>
+          <li><a href="opml/global-central-banks.opml">Central banks<span class="tag">global category</span></a></li>
+          <li><a href="opml/global-financial-institutions.opml">Financial institutions<span class="tag">global category</span></a></li>
+          <li><a href="opml/global-meteorology.opml">Meteorology<span class="tag">global category</span></a></li>
+          <li><a href="opml/global-statistics-and-regulators.opml">Statistics &amp; regulators<span class="tag">global category</span></a></li>
+        </ul>
+        <h3 style="font-family:Fraunces,Georgia,serif;font-size:1.15rem;margin:2rem 0 0.75rem;letter-spacing:-0.01em;">Country aggregates</h3>
+        <ul class="link-grid">
+          <li><a href="opml/us_all.opml">United States<span class="tag">us_all.opml</span></a></li>
+          <li><a href="opml/cn_all.opml">China<span class="tag">cn_all.opml</span></a></li>
+          <li><a href="opml/gb_all.opml">United Kingdom<span class="tag">gb_all.opml</span></a></li>
+          <li><a href="opml/de_all.opml">Germany<span class="tag">de_all.opml</span></a></li>
+          <li><a href="opml/jp_all.opml">Japan<span class="tag">jp_all.opml</span></a></li>
+          <li><a href="opml/kr_all.opml">Korea<span class="tag">kr_all.opml</span></a></li>
+          <li><a href="opml/au_all.opml">Australia<span class="tag">au_all.opml</span></a></li>
+          <li><a href="opml/ca_all.opml">Canada<span class="tag">ca_all.opml</span></a></li>
+          <li><a href="opml/ch_all.opml">Switzerland<span class="tag">ch_all.opml</span></a></li>
+          <li><a href="opml/no_all.opml">Norway<span class="tag">no_all.opml</span></a></li>
+          <li><a href="opml/se_all.opml">Sweden<span class="tag">se_all.opml</span></a></li>
+          <li><a href="opml/xx_all.opml">International (xx)<span class="tag">xx_all.opml</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="structure" aria-labelledby="structure-heading">
+      <div class="wrap">
+        <h2 id="structure-heading">File structure</h2>
+        <p class="section-lead">
+          <code>data/</code> is the source of truth. OPML under <code>opml/</code> is generated and should stay in sync.
+        </p>
+        <pre class="tree" aria-label="Repository layout"><span class="dir">awesome-rss/</span>
+├── <span class="file">index.html</span>                 <span class="note"># this GitHub Pages site</span>
+├── <span class="file">README.md</span>
+├── <span class="file">CONTRIBUTING.md</span>
+├── <span class="file">LICENSE</span>                    <span class="note"># CC0 1.0</span>
+├── <span class="dir">data/</span>                       <span class="note"># source records (edit here)</span>
+│   ├── <span class="file">us-central-banks.json</span>
+│   ├── <span class="file">cn-statistics.json</span>
+│   ├── <span class="file">xx-regulators.json</span>    <span class="note"># xx = international</span>
+│   └── <span class="note">… {cc}-{category}.json</span>
+├── <span class="dir">opml/</span>                       <span class="note"># generated subscription files</span>
+│   ├── <span class="file">all-feeds.opml</span>
+│   ├── <span class="file">global-*.opml</span>
+│   └── <span class="file">{cc}_all.opml</span>
+├── <span class="dir">scripts/</span>
+│   ├── <span class="file">validate_feeds.py</span>
+│   └── <span class="file">build_opml.py</span>
+└── <span class="dir">.github/workflows/</span>
+    └── <span class="file">validate.yml</span></pre>
+
+        <div class="explain">
+          <div>
+            <h3>data/{cc}-{category}.json</h3>
+            <p>
+              One country per file. <code>{cc}</code> is a lowercase ISO 3166-1 alpha-2 code
+              (<code>us</code>, <code>cn</code>, <code>gb</code>). Use <code>xx</code> for
+              international institutions (<code>country_code</code> is <code>null</code>).
+              Each record has name, region, category, feed/homepage URLs, format, language, and notes.
+            </p>
+          </div>
+          <div>
+            <h3>opml/</h3>
+            <p>
+              Built by <code>scripts/build_opml.py</code>. Global category files, a full dump
+              (<code>all-feeds.opml</code>), and per-country aggregates (<code>{cc}_all.opml</code>).
+              Import into any OPML-capable reader.
+            </p>
+          </div>
+          <div>
+            <h3>scripts/</h3>
+            <p>
+              <code>validate_feeds.py</code> checks schema and naming rules.
+              <code>build_opml.py</code> regenerates every OPML file from <code>data/</code>.
+              Run both after editing JSON.
+            </p>
+          </div>
+          <div>
+            <h3>CI</h3>
+            <p>
+              Pull requests run validation and confirm committed OPML matches the source data,
+              so the published directory stays consistent.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contribute" aria-labelledby="contribute-heading">
+      <div class="wrap">
+        <h2 id="contribute-heading">Contribute</h2>
+        <p class="section-lead">
+          Only official, public institutional feeds. No paywalled, scraped, or unofficial sources.
+          Edit JSON under <code>data/</code>, then regenerate OPML.
+        </p>
+        <pre class="tree" style="margin-bottom:1.25rem;">python scripts/validate_feeds.py
+python scripts/build_opml.py</pre>
+        <p class="section-lead" style="margin-bottom:0;">
+          Read <a href="https://github.com/pkrss/awesome-rss/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>
+          before opening a pull request. Correction or removal requests: open an Issue naming the organization and URL.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Repository metadata is dedicated to the public domain under
+        <a href="https://github.com/pkrss/awesome-rss/blob/main/LICENSE">CC0 1.0</a>.
+        Linked websites, feed content, and trademarks remain with their owners.
+        Listing a feed does not imply endorsement.
+      </p>
+      <p>
+        <a href="https://github.com/pkrss/awesome-rss">github.com/pkrss/awesome-rss</a>
+        · Pages:
+        <a href="https://pkrss.github.io/">pkrss.github.io</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
