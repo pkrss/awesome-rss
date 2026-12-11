@@ -10,6 +10,9 @@ Only official, public institutional feeds are in scope. This project lists
 plain-text organization names, public feed and homepage URLs, and basic
 metadata. It does not host or redistribute feed articles or full-text content.
 
+Browse and search the directory on the official website:
+[https://awesome-rss.pkrss.com/](https://awesome-rss.pkrss.com/).
+
 ## Browse the feeds
 
 - [All feeds](opml/all-feeds.opml)
